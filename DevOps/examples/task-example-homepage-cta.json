@@ -1,0 +1,45 @@
+{
+  "id": "task-2026-04-25-001",
+  "title": "Soften homepage hero CTA copy",
+  "source": "ash",
+  "repo": "ashneil12/Mirrormen",
+  "branch": "feat/hero-cta-soften",
+  "owner_agent": "marcus",
+  "review_agent": "boethius",
+  "priority": "medium",
+  "status": "ready",
+  "goal": "Make the homepage hero CTA feel warmer and more inviting without changing layout or color.",
+  "ash_intent": "It feels too cold. Make it sound like a friend, not a funnel.",
+  "acceptance_criteria": [
+    "Hero CTA button text is updated to a warmer phrase.",
+    "Supporting subline under the CTA is rewritten to sound human.",
+    "No layout, color, or component structure changes.",
+    "Mobile and desktop both render without overflow.",
+    "Vercel preview deploys successfully."
+  ],
+  "out_of_scope": [
+    "Changing hero image.",
+    "Adding new sections.",
+    "Touching pricing or auth flows."
+  ],
+  "test_plan": [
+    "Run typecheck and build locally.",
+    "Open Vercel preview, verify desktop hero renders.",
+    "Open Vercel preview on mobile width, verify no overflow."
+  ],
+  "links": {
+    "github_pr": null,
+    "github_issue": null,
+    "vercel_preview": null,
+    "production": "https://mirrormen.life",
+    "discord_thread": null
+  },
+  "events": [
+    {
+      "at": "2026-04-25T09:30:00Z",
+      "actor": "aurelius",
+      "event": "task_created",
+      "detail": "Drafted from Ash voice note."
+    }
+  ]
+}
